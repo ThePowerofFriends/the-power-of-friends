@@ -12,8 +12,8 @@
   <meta name="description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
 
   <!-- โลโก้คู่แท็บเบราว์เซอร์ (Favicon) และไอคอนมือถือ -->
-  <link rel="icon" type="image/jpeg" href="logo.jpg?v=3">
-  <link rel="apple-touch-icon" href="logo.jpg?v=3">
+  <link rel="icon" type="image/png" href="logo.png?v=4">
+  <link rel="apple-touch-icon" href="logo.png?v=4">
 
   <!-- การ์ดพรีวิวเมื่อแชร์ลิงก์ใน LINE / Facebook / Messenger -->
   <meta property="og:type" content="website">
@@ -21,13 +21,13 @@
   <meta property="og:url" content="https://thepoweroffriends.github.io/the-power-of-friends/">
   <meta property="og:title" content="พรรคพลังฉันทมิตร | The Power of Friends">
   <meta property="og:description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
-  <meta property="og:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.jpg?v=3">
+  <meta property="og:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.png?v=4">
 
   <!-- การ์ดพรีวิวสำหรับ X (Twitter) และแอปแชท -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="พรรคพลังฉันทมิตร | The Power of Friends">
   <meta name="twitter:description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
-  <meta name="twitter:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.jpg?v=3">
+  <meta name="twitter:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.png?v=4">
 
   <style>
     * {
@@ -104,7 +104,7 @@
 
   <!-- หน้าจอโหลด -->
   <div id="loader" aria-live="polite">
-    <img src="logo.jpg?v=3" alt="โลโก้ พรรคพลังฉันทมิตร" class="loader-logo">
+    <img src="logo.png?v=4" alt="โลโก้ พรรคพลังฉันทมิตร" class="loader-logo">
     <div class="spinner"></div>
     <p class="loader-text">กำลังโหลดระบบ...</p>
   </div>
@@ -132,16 +132,4 @@
     const loader = document.getElementById("loader");
 
     function hideLoader() {
-      if (!loader || loader.classList.contains("hidden")) return;
-      loader.classList.add("hidden");
-      setTimeout(function () {
-        loader.style.display = "none";
-      }, 400);
-    }
-
-    iframe.addEventListener("load", hideLoader);
-    iframe.src = GAS_URL + window.location.search + window.location.hash;
-    setTimeout(hideLoader, 8000);
-  </script>
-</body>
-</html>
+      if (!loader || loader
