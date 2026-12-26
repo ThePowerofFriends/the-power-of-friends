@@ -126,10 +126,23 @@
   </noscript>
 
   <script>
-    const GAS_URL = "https://script.google.com/a/macros/tsu.ac.th/s/AKfycbxuILR2ofNi-dVm96w5L6j7cZbQJb4PpFoAWffNWyZPAD9Hdk4r5y8SJkikZcyFcJN8/exec";
+    // อัปเดตเป็นลิงก์ใหม่ (ตัด /a/tsu.ac.th ออกแล้ว)
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbxuILR2ofNi-dVm96w5L6j7cZbQJb4PpFoAWffNWyZPAD9Hdk4r5y8SJkikZcyFcJN8/exec";
 
     const iframe = document.getElementById("gas-frame");
     const loader = document.getElementById("loader");
 
     function hideLoader() {
-      if (!loader || loader
+      if (!loader || loader.classList.contains("hidden")) return;
+      loader.classList.add("hidden");
+      setTimeout(function () {
+        loader.style.display = "none";
+      }, 400);
+    }
+
+    iframe.addEventListener("load", hideLoader);
+    iframe.src = GAS_URL + window.location.search + window.location.hash;
+    setTimeout(hideLoader, 8000);
+  </script>
+</body>
+</html>
