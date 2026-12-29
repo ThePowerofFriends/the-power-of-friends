@@ -1,148 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-
-  <!-- สีแถบด้านบนของเบราว์เซอร์บนมือถือ -->
-  <meta name="theme-color" content="#0d3b33">
-
-  <!-- ชื่อเว็บไซต์ที่แสดงบนแท็บเบราว์เซอร์ และคำอธิบายเว็บ -->
-  <title>พรรคพลังฉันทมิตร | The Power of Friends</title>
-  <meta name="description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
-
-  <!-- โลโก้คู่แท็บเบราว์เซอร์ (Favicon) และไอคอนมือถือ -->
-  <link rel="icon" type="image/png" href="logo.png?v=4">
-  <link rel="apple-touch-icon" href="logo.png?v=4">
-
-  <!-- การ์ดพรีวิวเมื่อแชร์ลิงก์ใน LINE / Facebook / Messenger -->
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="th_TH">
-  <meta property="og:url" content="https://thepoweroffriends.github.io/the-power-of-friends/">
-  <meta property="og:title" content="พรรคพลังฉันทมิตร | The Power of Friends">
-  <meta property="og:description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
-  <meta property="og:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.png?v=4">
-
-  <!-- การ์ดพรีวิวสำหรับ X (Twitter) และแอปแชท -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="พรรคพลังฉันทมิตร | The Power of Friends">
-  <meta name="twitter:description" content="เว็บไซต์ทางการ พรรคพลังฉันทมิตร (The Power of Friends)">
-  <meta name="twitter:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.png?v=4">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec">
+  <title>กำลังเข้าสู่เว็บไซต์พรรคพลังฉันทมิตร</title>
+  <script>
+    (function () {
+      var destination = 'https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec';
+      window.location.replace(destination);
+    }());
+  </script>
   <style>
-    * {
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
       margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f4f7f5;
+      color: #183b2b;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-align: center;
     }
-
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background-color: #0d3b33;
-    }
-
-    #gas-frame {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      height: 100dvh;
-      border: none;
-      display: block;
-    }
-
-    #loader {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      background: radial-gradient(circle at center, #145348 0%, #0a2a24 100%);
-      transition: opacity 0.35s ease;
-    }
-
-    #loader.hidden {
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .loader-logo {
-      width: 96px;
-      height: 96px;
-      object-fit: cover;
+    main {
+      width: min(100%, 520px);
+      padding: 32px 24px;
+      border: 1px solid #dce7df;
       border-radius: 18px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      background: #fff;
+      box-shadow: 0 12px 40px rgba(20, 55, 37, .08);
     }
-
-    .spinner {
-      width: 28px;
-      height: 28px;
-      border: 3px solid rgba(255, 255, 255, 0.2);
-      border-top-color: #ffffff;
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
+    h1 { margin: 0 0 12px; font-size: 1.35rem; }
+    p { margin: 0 0 22px; color: #52675a; line-height: 1.7; }
+    a {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #176b43;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
     }
-
-    .loader-text {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
-      font-size: 14px;
-      color: #e2e8f0;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
+    a:focus-visible { outline: 3px solid #e2b94b; outline-offset: 3px; }
   </style>
 </head>
 <body>
-
-  <!-- หน้าจอโหลด -->
-  <div id="loader" aria-live="polite">
-    <img src="logo.png?v=4" alt="โลโก้ พรรคพลังฉันทมิตร" class="loader-logo">
-    <div class="spinner"></div>
-    <p class="loader-text">กำลังโหลดระบบ...</p>
-  </div>
-
-  <!-- กรอบ iframe เชื่อมไปยัง Google Apps Script -->
-  <iframe
-    id="gas-frame"
-    title="พรรคพลังฉันทมิตร | The Power of Friends"
-    allow="fullscreen; camera; microphone; geolocation; clipboard-read; clipboard-write; autoplay"
-    allowfullscreen
-    loading="eager"
-    referrerpolicy="strict-origin-when-cross-origin">
-  </iframe>
-
-  <noscript>
-    <p style="text-align:center; padding:40px; font-family:sans-serif; color:#ffffff;">
-      กรุณาเปิดใช้งาน JavaScript บนเบราว์เซอร์เพื่อเข้าสู่เว็บไซต์
-    </p>
-  </noscript>
-
-  <script>
-    // อัปเดตเป็นลิงก์ใหม่ (ตัด /a/tsu.ac.th ออกแล้ว)
-    const GAS_URL = "https://script.google.com/macros/s/AKfycbxuILR2ofNi-dVm96w5L6j7cZbQJb4PpFoAWffNWyZPAD9Hdk4r5y8SJkikZcyFcJN8/exec";
-
-    const iframe = document.getElementById("gas-frame");
-    const loader = document.getElementById("loader");
-
-    function hideLoader() {
-      if (!loader || loader.classList.contains("hidden")) return;
-      loader.classList.add("hidden");
-      setTimeout(function () {
-        loader.style.display = "none";
-      }, 400);
-    }
-
-    iframe.addEventListener("load", hideLoader);
-    iframe.src = GAS_URL + window.location.search + window.location.hash;
-    setTimeout(hideLoader, 8000);
-  </script>
+  <main>
+    <h1>กำลังเข้าสู่เว็บไซต์พรรคพลังฉันทมิตร</h1>
+    <p>ระบบกำลังนำคุณไปยังเว็บไซต์หลัก หากหน้าไม่เปลี่ยนโดยอัตโนมัติ กรุณากดปุ่มด้านล่าง</p>
+    <a href="https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec">เข้าสู่เว็บไซต์</a>
+  </main>
 </body>
 </html>
