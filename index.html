@@ -2,57 +2,133 @@
 <html lang="th">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec">
-  <title>กำลังเข้าสู่เว็บไซต์พรรคพลังฉันทมิตร</title>
-  <script>
-    (function () {
-      var destination = 'https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec';
-      window.location.replace(destination);
-    }());
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123d2d">
+  <meta name="description" content="เว็บไซต์ทางการของพรรคพลังฉันทมิตร">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thepoweroffriends.github.io/the-power-of-friends/">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="shortcut icon" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="พรรคพลังฉันทมิตร | เว็บไซต์ทางการ">
+  <meta property="og:description" content="เว็บไซต์ทางการของพรรคพลังฉันทมิตร">
+  <meta property="og:url" content="https://thepoweroffriends.github.io/the-power-of-friends/">
+  <meta property="og:image" content="https://thepoweroffriends.github.io/the-power-of-friends/logo.png">
+  <title>พรรคพลังฉันทมิตร | เว็บไซต์ทางการ</title>
   <style>
     :root { color-scheme: light; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { background: #f5f7f5; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    #partyApp {
+      position: fixed;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: 0;
+      background: #f5f7f5;
+    }
+    #loadingScreen {
+      position: fixed;
+      inset: 0;
+      z-index: 5;
       display: grid;
       place-items: center;
       padding: 24px;
-      background: #f4f7f5;
-      color: #183b2b;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f5f7f5;
+      transition: opacity .25s ease, visibility .25s ease;
+    }
+    .loading-card {
+      width: min(100%, 360px);
+      padding: 28px 24px;
       text-align: center;
-    }
-    main {
-      width: min(100%, 520px);
-      padding: 32px 24px;
-      border: 1px solid #dce7df;
-      border-radius: 18px;
+      border: 1px solid #e0e9e2;
+      border-radius: 20px;
       background: #fff;
-      box-shadow: 0 12px 40px rgba(20, 55, 37, .08);
+      box-shadow: 0 12px 36px rgba(16, 54, 37, .08);
+      color: #173c2c;
     }
-    h1 { margin: 0 0 12px; font-size: 1.35rem; }
-    p { margin: 0 0 22px; color: #52675a; line-height: 1.7; }
-    a {
+    .brand-logo {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 16px;
+      object-fit: contain;
+      border-radius: 16px;
+    }
+    .loading-title { margin: 0; font-size: 18px; font-weight: 700; }
+    .loading-note { margin: 7px 0 0; color: #627368; font-size: 13px; line-height: 1.6; }
+    .spinner {
+      width: 25px;
+      height: 25px;
+      margin: 18px auto 0;
+      border: 3px solid #dfe9e2;
+      border-top-color: #176b43;
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+    .fallback-link {
       display: inline-block;
-      padding: 12px 22px;
-      border-radius: 999px;
-      background: #176b43;
-      color: #fff;
-      font-weight: 700;
-      text-decoration: none;
+      margin-top: 16px;
+      color: #176b43;
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
-    a:focus-visible { outline: 3px solid #e2b94b; outline-offset: 3px; }
+    body.app-loaded #loadingScreen { opacity: 0; visibility: hidden; pointer-events: none; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>กำลังเข้าสู่เว็บไซต์พรรคพลังฉันทมิตร</h1>
-    <p>ระบบกำลังนำคุณไปยังเว็บไซต์หลัก หากหน้าไม่เปลี่ยนโดยอัตโนมัติ กรุณากดปุ่มด้านล่าง</p>
-    <a href="https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec">เข้าสู่เว็บไซต์</a>
-  </main>
+  <iframe
+    id="partyApp"
+    title="เว็บไซต์ทางการ พรรคพลังฉันทมิตร"
+    src="https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec"
+    allow="clipboard-read; clipboard-write; fullscreen"
+    allowfullscreen
+    loading="eager"
+    referrerpolicy="strict-origin-when-cross-origin">
+  </iframe>
+
+  <div id="loadingScreen" role="status" aria-live="polite">
+    <div class="loading-card">
+      <img class="brand-logo" src="./logo.png" alt="โลโก้พรรคพลังฉันทมิตร" onerror="this.style.display='none'">
+      <p class="loading-title">พรรคพลังฉันทมิตร</p>
+      <p class="loading-note">กำลังเชื่อมต่อเว็บไซต์ทางการ</p>
+      <div class="spinner" aria-hidden="true"></div>
+      <a class="fallback-link" href="https://script.google.com/macros/s/AKfycbxBrVjexpfgKfvPo7E7qOeUjtjBhlcAja54oG-Ag8W0nxADmLxjDwL18G6RtN9WtWE1qQ/exec" target="_blank" rel="noopener noreferrer">หากหน้าเว็บไม่แสดง กดเปิดเว็บไซต์ที่นี่</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var frame = document.getElementById('partyApp');
+      var loadScreen = document.getElementById('loadingScreen');
+      var finished = false;
+
+      function showApp() {
+        if (finished) return;
+        finished = true;
+        document.body.className += ' app-loaded';
+      }
+
+      frame.addEventListener('load', showApp);
+
+      window.setTimeout(function () {
+        if (!finished) {
+          var note = loadScreen.querySelector('.loading-note');
+          if (note) note.textContent = 'เว็บไซต์ใช้เวลาโหลดนานกว่าปกติ สามารถเปิดเว็บไซต์ในแท็บใหม่ได้จากลิงก์ด้านล่าง';
+          var spinner = loadScreen.querySelector('.spinner');
+          if (spinner) spinner.style.display = 'none';
+        }
+      }, 12000);
+    }());
+  </script>
 </body>
 </html>
